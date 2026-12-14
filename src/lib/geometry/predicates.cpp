@@ -11,7 +11,7 @@ double cross(const Point& a, const Point& b, const Point& c)
 }
 
 int turn(const Point& a, const Point& b, const Point& p, double eps)
-{
+{ /////////////////////
     const double value = cross(a, b, p);
     const double tolerance = std::abs(eps);
     if (value > tolerance) {
@@ -49,3 +49,4 @@ bool onSegment(const Point& a, const Point& b, const Point& p, double eps)
     return distanceX * distanceX + distanceY * distanceY <= tolerance * tolerance;
 }
 } 
+// Adapted by Yulia Lesnitskaya for Task 1

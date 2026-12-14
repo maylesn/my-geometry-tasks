@@ -62,7 +62,7 @@ private:
     void handleHullDrag(int index, const QPointF& screenPos);
     void computeHull();
 
-    // Задача 6: триангуляция Делоне.
+    // Задача 6: триангуляция Делоне //
     void handleDelaunayClick(const QPointF& screenPos);
     void handleDelaunayDrag(int index, const QPointF& screenPos);
     void computeDelaunay();
