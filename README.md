@@ -1,4 +1,11 @@
 # Проект 3. Автоматическое тестирование библиотеки `geometry`
+Для запуска 
+```bash
+cmake -S . -B build -DBUILD_TESTING=OFF 
+cmake --build build -j2
+./build/src/apps/GeometryWorkbench/GeometryWorkbench
+```
+ 
 
 [![CI: сборка и тесты](https://github.com/ZhizhchenkoA/CompGeomFSR/actions/workflows/test-geometry.yml/badge.svg)](https://github.com/ZhizhchenkoA/CompGeomFSR/actions/workflows/test-geometry.yml)
 
